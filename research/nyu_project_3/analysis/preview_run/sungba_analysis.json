@@ -1,0 +1,193 @@
+{
+  "label": "sungba",
+  "file": "research/nyu_project_3/audio_previews/sungba_original_preview.mp3",
+  "duration_seconds": 29.986,
+  "engine_global": {
+    "file": "/agent/repos/diaspora-mir-engine/research/nyu_project_3/audio_previews/sungba_original_preview.mp3",
+    "file_name": "sungba_original_preview.mp3",
+    "format": "mp3",
+    "features": {
+      "tempo_bpm": 111.62,
+      "beats_confidence": 3.6519,
+      "energy_rms": 0.348526,
+      "onset_rate_per_second": 5.302,
+      "duration_seconds": 29.989,
+      "groove": {
+        "rhythmic_complexity": 0.5013,
+        "syncopation": 0.3648,
+        "pulse_clarity": 0.7682,
+        "log_drum_presence": 1.0,
+        "danceability_custom": 0.6935
+      }
+    },
+    "metadata": {
+      "backend": "essentia",
+      "version": "1.3.0"
+    }
+  },
+  "window_features": [
+    {
+      "t_start": 0.0,
+      "t_end": 5.0,
+      "rms": 0.321883,
+      "spectral_centroid_hz": 2924.43,
+      "low_band_ratio_30_120": 0.1202,
+      "mid_band_ratio_120_2k": 0.3955,
+      "high_band_ratio_2k_8k": 0.3472,
+      "onset_density_per_s": 4.4
+    },
+    {
+      "t_start": 2.5,
+      "t_end": 7.5,
+      "rms": 0.351792,
+      "spectral_centroid_hz": 2726.29,
+      "low_band_ratio_30_120": 0.1391,
+      "mid_band_ratio_120_2k": 0.391,
+      "high_band_ratio_2k_8k": 0.3309,
+      "onset_density_per_s": 7.2
+    },
+    {
+      "t_start": 5.0,
+      "t_end": 10.0,
+      "rms": 0.376434,
+      "spectral_centroid_hz": 2399.86,
+      "low_band_ratio_30_120": 0.1833,
+      "mid_band_ratio_120_2k": 0.392,
+      "high_band_ratio_2k_8k": 0.2837,
+      "onset_density_per_s": 7.6
+    },
+    {
+      "t_start": 7.5,
+      "t_end": 12.5,
+      "rms": 0.416887,
+      "spectral_centroid_hz": 2173.46,
+      "low_band_ratio_30_120": 0.2235,
+      "mid_band_ratio_120_2k": 0.3929,
+      "high_band_ratio_2k_8k": 0.2616,
+      "onset_density_per_s": 7.2
+    },
+    {
+      "t_start": 10.0,
+      "t_end": 15.0,
+      "rms": 0.392658,
+      "spectral_centroid_hz": 2158.63,
+      "low_band_ratio_30_120": 0.1917,
+      "mid_band_ratio_120_2k": 0.4341,
+      "high_band_ratio_2k_8k": 0.2659,
+      "onset_density_per_s": 6.6
+    },
+    {
+      "t_start": 12.5,
+      "t_end": 17.5,
+      "rms": 0.371338,
+      "spectral_centroid_hz": 2220.24,
+      "low_band_ratio_30_120": 0.1689,
+      "mid_band_ratio_120_2k": 0.4442,
+      "high_band_ratio_2k_8k": 0.266,
+      "onset_density_per_s": 7.2
+    },
+    {
+      "t_start": 15.0,
+      "t_end": 20.0,
+      "rms": 0.41362,
+      "spectral_centroid_hz": 2255.76,
+      "low_band_ratio_30_120": 0.1978,
+      "mid_band_ratio_120_2k": 0.416,
+      "high_band_ratio_2k_8k": 0.2621,
+      "onset_density_per_s": 7.8
+    },
+    {
+      "t_start": 17.5,
+      "t_end": 22.5,
+      "rms": 0.418502,
+      "spectral_centroid_hz": 2708.77,
+      "low_band_ratio_30_120": 0.1993,
+      "mid_band_ratio_120_2k": 0.3501,
+      "high_band_ratio_2k_8k": 0.3121,
+      "onset_density_per_s": 7.4
+    },
+    {
+      "t_start": 20.0,
+      "t_end": 25.0,
+      "rms": 0.401667,
+      "spectral_centroid_hz": 2915.38,
+      "low_band_ratio_30_120": 0.1939,
+      "mid_band_ratio_120_2k": 0.3141,
+      "high_band_ratio_2k_8k": 0.3442,
+      "onset_density_per_s": 5.6
+    },
+    {
+      "t_start": 22.5,
+      "t_end": 27.5,
+      "rms": 0.382189,
+      "spectral_centroid_hz": 2632.14,
+      "low_band_ratio_30_120": 0.1948,
+      "mid_band_ratio_120_2k": 0.3469,
+      "high_band_ratio_2k_8k": 0.3099,
+      "onset_density_per_s": 7.0
+    }
+  ],
+  "candidate_change_points": [
+    {
+      "t_approx": 2.5,
+      "metric": "onset_density_per_s",
+      "delta": 2.8,
+      "from": 4.4,
+      "to": 7.2
+    },
+    {
+      "t_approx": 5.0,
+      "metric": "low_band_ratio_30_120",
+      "delta": 0.0442,
+      "from": 0.1391,
+      "to": 0.1833
+    },
+    {
+      "t_approx": 7.5,
+      "metric": "rms",
+      "delta": 0.04045,
+      "from": 0.376434,
+      "to": 0.416887
+    },
+    {
+      "t_approx": 7.5,
+      "metric": "low_band_ratio_30_120",
+      "delta": 0.0402,
+      "from": 0.1833,
+      "to": 0.2235
+    },
+    {
+      "t_approx": 10.0,
+      "metric": "low_band_ratio_30_120",
+      "delta": -0.0318,
+      "from": 0.2235,
+      "to": 0.1917
+    },
+    {
+      "t_approx": 15.0,
+      "metric": "rms",
+      "delta": 0.04228,
+      "from": 0.371338,
+      "to": 0.41362
+    },
+    {
+      "t_approx": 17.5,
+      "metric": "spectral_centroid_hz",
+      "delta": 453.01,
+      "from": 2255.76,
+      "to": 2708.77
+    },
+    {
+      "t_approx": 20.0,
+      "metric": "onset_density_per_s",
+      "delta": -1.8,
+      "from": 7.4,
+      "to": 5.6
+    }
+  ],
+  "notes": {
+    "engine_metrics": "tempo/groove from mir_engine (Essentia preferred)",
+    "window_metrics": "new lightweight librosa calculations for this assignment",
+    "change_points": "computational candidates only; require human listening confirmation"
+  }
+}
