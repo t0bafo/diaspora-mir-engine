@@ -1,0 +1,35 @@
+{
+  "pair": "Asake \u2014 Sungba (original) vs Asake ft. Wizkid \u2014 MMS",
+  "sungba_file": "research/nyu_project_3/audio_previews/sungba_original_preview.mp3",
+  "mms_file": "research/nyu_project_3/audio_previews/mms_preview.mp3",
+  "sungba_duration": 29.986,
+  "mms_duration": 29.986,
+  "sungba_engine": {
+    "tempo_bpm": 111.62,
+    "beats_confidence": 3.6519,
+    "energy_rms": 0.348526,
+    "onset_rate_per_second": 5.302,
+    "duration_seconds": 29.989,
+    "groove": {
+      "rhythmic_complexity": 0.5013,
+      "syncopation": 0.3648,
+      "pulse_clarity": 0.7682,
+      "log_drum_presence": 1.0,
+      "danceability_custom": 0.6935
+    }
+  },
+  "mms_engine": {
+    "tempo_bpm": 90.53,
+    "beats_confidence": 1.4681,
+    "energy_rms": 0.391006,
+    "onset_rate_per_second": 4.435,
+    "duration_seconds": 29.989,
+    "groove": {
+      "rhythmic_complexity": 0.5924,
+      "syncopation": 0.391,
+      "pulse_clarity": 0.4493,
+      "log_drum_presence": 1.0,
+      "danceability_custom": 0.5419
+    }
+  }
+}
